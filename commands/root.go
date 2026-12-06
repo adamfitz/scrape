@@ -25,6 +25,7 @@ func Execute() {
 func init() {
 	rootCmd.AddCommand(lookupCmd)
 	rootCmd.AddCommand(batchCmd)
+	rootCmd.AddCommand(metaCmd)
 	rootCmd.AddCommand(backupCmd)
 	rootCmd.AddCommand(maintenanceCmd)
 	rootCmd.AddCommand(khinsiderCmd)
